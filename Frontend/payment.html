@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="logoreal.jpg" alt="Real Estate Hub Logo">
+        <h1>Payment</h1>
+    </header>
+
+    <section class="payment-section">
+        <div class="payment-container">
+            <h2 class="payment-gateway-header">Payment Gateway</h2>
+
+            <div class="qr-code-section">
+                <img src="qr.png" alt="QR Code for Payment">
+                <p>QR Code for Payment</p>
+            </div>
+
+            <div class="payment-instructions">
+                <p>Scan the QR code to complete your payment.</p>
+                <p>Please use your mobile payment app to scan the QR code.</p>
+                <p>Follow the instructions in your payment app to finalize the transaction.</p>
+            </div>
+
+            <div class="payment-buttons">
+                <button class="cancel-button" onclick="goBack()">Cancel Payment</button>
+                <button class="pay-button" onclick="paymentDone()">Payment Done.</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>
+          <a href="termsandconditions.html" target="blank">Terms and Conditions</a> |
+          <a href="contact.html" target="blank">Privacy Policy</a> | 
+          <a href="privacy.html" target="blank">Contact Us</a>
+        </p>
+        <p>&copy; 2024 Real Estate Hub. All Rights Reserved.</p>
+      </footer>
+
+    <script>
+        function goBack() {
+            window.location.href = 'index.html';
+        }
+
+        function paymentDone() {
+            alert('Payment Done!'); // Show the alert message
+            window.location.href = 'index.html'; 
+        }
+    </script>
+</body>
+</html>

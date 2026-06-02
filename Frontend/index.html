@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real Estate Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="logoreal.jpg" alt="Real Estate Hub Logo">
+    <div class="saved-icon" onclick="openSaved()"><pre><p>Cart</p> 🏡</pre></div>
+  </header>
+
+  <div id="savedModal" class="saved-modal">
+    <div class="saved-content">
+      <span class="close-btn" onclick="closeSaved()">&times;</span>
+      <h2>Saved Properties</h2>
+      <div id="saved-items"></div>
+      <h3 id="total-estimate">Estimated Total: ₹0</h3>
+      <button onclick="checkout()">Proceed</button>
+    </div>
+  </div>
+  
+  <div id="notification-container" class="notification">
+    <div id="notification-message">Added to cart!</div>
+  </div>
+
+
+  <section class="hero">
+    <h1>Find Your Dream Home</h1>
+    <p>Explore a variety of properties that suit your lifestyle.</p>
+  </section>
+
+  <section class="properties">
+    <div class="property-card">
+      <img src="apt1.jpg" alt="Apartment 1">
+      <h2>Luxury Apartment</h2>
+      <p>3BHK in Bangalore with modern amenities.</p>
+      <div class="price">₹75,00,000</div>
+      <button onclick="saveProperty('Luxury Apartment', 7500000)">Save Property</button>
+    </div>
+    <div class="property-card">
+      <img src="villa.jpg" alt="Villa">
+      <h2>Beachside Villa</h2>
+      <p>Beautiful villa with sea view in Goa.</p>
+      <div class="price">₹1,20,00,000</div>
+      <button onclick="saveProperty('Beachside Villa', 12000000)">Save Property</button>
+    </div>
+    <div class="property-card">
+      <img src="flat.2.jpg" alt="Flat">
+      <h2>Urban Flat</h2>
+      <p>1BHK in Mumbai, ideal for professionals.</p>
+      <div class="price">₹55,00,000</div>
+      <button onclick="saveProperty('Urban Flat', 5500000)">Save Property</button>
+    </div>
+    <div class="property-card">
+      <img src="house3.jpeg" alt="House">
+      <h2>Independent House</h2>
+      <p>Spacious 4BHK with garden in Hyderabad.</p>
+      <div class="price">₹95,00,000</div>
+      <button onclick="saveProperty('Independent House', 9500000)">Save Property</button>
+    </div>
+  </section>
+
+  <section class="reviews">
+    <h2>User Reviews</h2>
+    <div class="review-card">
+      <p>⭐⭐⭐⭐⭐<br>
+        "The platform is user-friendly, and the listings are detailed. Helped me find a great apartment quickly!"</p>
+      <span>- Priya Menon</span>
+    </div>
+    <div class="review-card">
+      <p>⭐⭐⭐⭐<br>
+        "I loved how easy it was to compare properties and save my choices. Definitely recommended!"</p>
+      <span>- Rahul Sharma</span>
+    </div>
+  </section>
+
+
+  <footer>
+    <p>
+      <a href="termsandconditions.html" target="blank">Terms and Conditions</a> |
+      <a href="contact.html" target="blank">Privacy Policy</a> | 
+      <a href="privacy.html" target="blank">Contact Us</a>
+    </p>
+    <p>&copy; 2024 Real Estate Hub. All Rights Reserved.</p>
+  </footer>
+  <script src="index_script.js"></script>
+
+ </body>
+</html>

@@ -1,0 +1,122 @@
+html, body { /* Apply to both html and body for full viewport coverage */
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #121212;
+  color: #e0e0e0;
+  height: 100%; /* Ensure html and body take full height */
+}
+
+body {
+  display: flex;
+  flex-direction: column; /* Stack header, container, footer vertically */
+  align-items: center;     /* Center horizontally within body */
+  justify-content: flex-start; /* Align items to the start vertically, then content will take space */
+  min-height: 100vh; /* Ensure body is at least viewport height */
+}
+
+.login-signup-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #1e1e1e;
+  border-bottom: 1px solid #333;
+  text-align: center;
+  width: 100%; /* Header takes full width */
+}
+
+.login-signup-header img {
+  width: 150px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.container {
+  background-color: #1e1e1e;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+  width: 400px;
+  text-align: center;
+  margin-top: 20px; /* Add some space below the header */
+  margin-bottom: 20px; /* Add some space above the footer */
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #ffffff; /* White heading text for dark background */
+}
+
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #b0b0b0;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: calc(100% - 24px); /* Adjust width to account for padding and border */
+  padding: 12px;
+  border: 1px solid #444;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+  font-size: 16px;
+  background-color: #2c2c2c;
+  color: #ffffff;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+  width: 100%; /* Button takes full width of form */
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+a {
+  color: #0099ff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #00bbff;
+}
+
+p {
+  margin-top: 15px;
+  color: #b0b0b0;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1e1e1e;
+  width: 100%; /* Footer takes full width */
+}
+
+footer p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #ffffff;
+}
